@@ -503,7 +503,6 @@ class AdminDashboard(ctk.CTk):
         ctk.CTkLabel(side_bar, text="Archive Records", font=FONT_HEADING, text_color=FONT_COLOR).pack(pady=20, padx=20)
         ctk.CTkButton(side_bar, text="View ID Photo", fg_color="#5a7d7f",  command=lambda: self.view_id_photo(from_archive=True)).pack(fill="x", padx=20, pady=10)        
         ctk.CTkButton(side_bar, text="Restore to Active", fg_color=FONT_COLOR, command=self.restore_tenant).pack(fill="x", padx=20, pady=10)
-        ctk.CTkButton(side_bar, text="View Payment History", fg_color="#5a7d7f", command=lambda: self.open_payment_history(from_archive=True)).pack(fill="x", padx=20, pady=10)
 
         self.load_archived()
 
